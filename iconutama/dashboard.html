@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-yellow-100 flex">
+
+  <!-- Sidebar -->
+  <aside class="w-64 bg-red-900 text-white h-screen p-6 flex flex-col gap-6 fixed left-0 top-0">
+      <h2 class="text-2xl font-bold mb-4">Admin Panel</h2>
+
+      <nav class="flex flex-col gap-4">
+          <a class="flex items-center gap-3 hover:text-gray-300" href="#">
+            <img src="fotodashboard/icondashboard" class="w-6 h-6" alt="Dashboard" />
+            Dashboard
+        </a>
+        <a class="flex items-center gap-3 hover:text-gray-300" href="#">
+            <img src="fotodashboard/iconverif.png" class="w-6 h-6" alt="Verifikasi Pembayaran" />
+            Verifikasi Pembayaran
+        </a>
+
+        <a class="flex items-center gap-3 hover:text-gray-300" href="#">
+            <img src="fotodashboard/iconpesanan.png" class="w-6 h-6" alt="Kelola Pesanan" />
+            Kelola Pesanan
+        </a>
+
+        <a class="flex items-center gap-3 hover:text-gray-300" href="#">
+            <img src="fotodashboard/iconproduk.png" class="w-6 h-6" alt="Kelola Produk" />
+            Kelola Produk
+        </a>
+
+        <a class="flex items-center gap-3 hover:text-gray-300" href="#">
+            <img src="fotodashboard/iconlaporan.png" class="w-6 h-6" alt="Laporan Penjualan" />
+            Laporan Penjualan
+        </a>
+
+        <a class="flex items-center gap-3 hover:text-gray-300" href="#">
+            <img src="fotodashboard/iconprofile.png" class="w-6 h-6" alt="Profile Admin" />
+            Profile Admin
+        </a>
+
+        <a class="flex items-center gap-3 hover:text-gray-300" href="#">
+            <img src="fotodashboard/iconulasan.png" class="w-6 h-6" alt="Rekap Ulasan" />
+            Rekap Ulasan
+        </a>
+
+        <a class="flex items-center gap-3 hover:text-gray-300" href="#">
+            <img src="fotodashboard/iconlogout.png" class="w-6 h-6" alt="Keluar" />
+            Keluar
+        </a>
+
+      </nav>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="ml-64 w-full p-8">
+
+      <!-- Top Bar -->
+      <header class="w-full flex items-center justify-between mb-8">
+          <div class="text-xl font-semibold text-gray-700">Dashboard</div>
+
+          <div class="flex items-center gap-4">
+              <input type="text" placeholder="Cari produk.." class="border border-red-900 rounded-full px-4 py-1 focus:outline-none">
+              <div class="text-red-900 text-2xl">👤</div>
+          </div>
+      </header>
+
+      <!-- Breadcrumb -->
+      <p class="text-gray-600 mb-6">Admin / Dashboard</p>
+
+      <!-- Card: Yang Perlu Dilakukan -->
+      <section class="bg-red-50 rounded-lg shadow p-6 mb-10">
+          <h3 class="text-lg font-semibold text-red-900 mb-4">Yang Perlu Dilakukan</h3>
+
+          <div class="grid grid-cols-4 gap-6 text-center text-red-900">
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Baru</p>
+              </div>
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Verifikasi Pembayaran</p>
+              </div>
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Sedang Diproses</p>
+              </div>
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Dikirim</p>
+              </div>
+          </div>
+
+          <div class="grid grid-cols-4 gap-6 mt-6 text-center text-red-900">
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Pembayaran Lunas</p>
+              </div>
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Selesai</p>
+              </div>
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Review</p>
+              </div>
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Dibatalkan</p>
+              </div>
+          </div>
+      </section>
+
+      <!-- Statistik Pesanan -->
+      <section class="bg-red-50 rounded-lg shadow p-6">
+          <h3 class="text-lg font-semibold text-red-900 mb-4">Statistik Pesanan</h3>
+
+          <div class="grid grid-cols-2 gap-6 text-center text-red-900">
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Total Pesanan</p>
+              </div>
+              <div>
+                  <p class="text-xl font-bold">0</p>
+                  <p>Ulasan Produk</p>
+              </div>
+          </div>
+      </section>
+
+  </main>
+</body>
+</html>
